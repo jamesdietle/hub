@@ -1,0 +1,237 @@
+len(results) == 4
+len(results["s00-raw"]["crowdsecurity/non-syslog"]) == 7
+results["s00-raw"]["crowdsecurity/non-syslog"][0].Success == true
+results["s00-raw"]["crowdsecurity/non-syslog"][0].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest00\",\"level\":2,\"time\":\"2026-12-28T10:00:00+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: alice (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s00-raw"]["crowdsecurity/non-syslog"][0].Evt.Parsed["program"] == "Nextcloud"
+basename(results["s00-raw"]["crowdsecurity/non-syslog"][0].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s00-raw"]["crowdsecurity/non-syslog"][0].Evt.Meta["datasource_type"] == "file"
+results["s00-raw"]["crowdsecurity/non-syslog"][0].Evt.Whitelisted == false
+results["s00-raw"]["crowdsecurity/non-syslog"][1].Success == true
+results["s00-raw"]["crowdsecurity/non-syslog"][1].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest01\",\"level\":2,\"time\":\"2026-12-28T10:00:01+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: bob smith (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s00-raw"]["crowdsecurity/non-syslog"][1].Evt.Parsed["program"] == "Nextcloud"
+basename(results["s00-raw"]["crowdsecurity/non-syslog"][1].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s00-raw"]["crowdsecurity/non-syslog"][1].Evt.Meta["datasource_type"] == "file"
+results["s00-raw"]["crowdsecurity/non-syslog"][1].Evt.Whitelisted == false
+results["s00-raw"]["crowdsecurity/non-syslog"][2].Success == true
+results["s00-raw"]["crowdsecurity/non-syslog"][2].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest02\",\"level\":2,\"time\":\"2026-12-28T10:00:02+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: x (Remote IP: 198.51.100.7) (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s00-raw"]["crowdsecurity/non-syslog"][2].Evt.Parsed["program"] == "Nextcloud"
+basename(results["s00-raw"]["crowdsecurity/non-syslog"][2].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s00-raw"]["crowdsecurity/non-syslog"][2].Evt.Meta["datasource_type"] == "file"
+results["s00-raw"]["crowdsecurity/non-syslog"][2].Evt.Whitelisted == false
+results["s00-raw"]["crowdsecurity/non-syslog"][3].Success == true
+results["s00-raw"]["crowdsecurity/non-syslog"][3].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest03\",\"level\":2,\"time\":\"2026-12-28T10:00:03+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: y (Remote IP: 2001:db8::7) (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s00-raw"]["crowdsecurity/non-syslog"][3].Evt.Parsed["program"] == "Nextcloud"
+basename(results["s00-raw"]["crowdsecurity/non-syslog"][3].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s00-raw"]["crowdsecurity/non-syslog"][3].Evt.Meta["datasource_type"] == "file"
+results["s00-raw"]["crowdsecurity/non-syslog"][3].Evt.Whitelisted == false
+results["s00-raw"]["crowdsecurity/non-syslog"][4].Success == true
+results["s00-raw"]["crowdsecurity/non-syslog"][4].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest04\",\"level\":2,\"time\":\"2026-12-28T10:00:04+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: Bruteforce attempt from \\\"198.51.100.8\\\" detected for action \\\"login\\\" (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s00-raw"]["crowdsecurity/non-syslog"][4].Evt.Parsed["program"] == "Nextcloud"
+basename(results["s00-raw"]["crowdsecurity/non-syslog"][4].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s00-raw"]["crowdsecurity/non-syslog"][4].Evt.Meta["datasource_type"] == "file"
+results["s00-raw"]["crowdsecurity/non-syslog"][4].Evt.Whitelisted == false
+results["s00-raw"]["crowdsecurity/non-syslog"][5].Success == true
+results["s00-raw"]["crowdsecurity/non-syslog"][5].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest05\",\"level\":2,\"time\":\"2026-12-28T10:00:05+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: Trusted domain error. \\\"198.51.100.9\\\" x (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s00-raw"]["crowdsecurity/non-syslog"][5].Evt.Parsed["program"] == "Nextcloud"
+basename(results["s00-raw"]["crowdsecurity/non-syslog"][5].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s00-raw"]["crowdsecurity/non-syslog"][5].Evt.Meta["datasource_type"] == "file"
+results["s00-raw"]["crowdsecurity/non-syslog"][5].Evt.Whitelisted == false
+results["s00-raw"]["crowdsecurity/non-syslog"][6].Success == true
+results["s00-raw"]["crowdsecurity/non-syslog"][6].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest06\",\"level\":2,\"time\":\"2026-12-28T10:00:06+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: 'x' (Remote IP: '198.51.100.10' (Remote IP: '203.0.113.9')\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s00-raw"]["crowdsecurity/non-syslog"][6].Evt.Parsed["program"] == "Nextcloud"
+basename(results["s00-raw"]["crowdsecurity/non-syslog"][6].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s00-raw"]["crowdsecurity/non-syslog"][6].Evt.Meta["datasource_type"] == "file"
+results["s00-raw"]["crowdsecurity/non-syslog"][6].Evt.Whitelisted == false
+len(results["s00-raw"]["crowdsecurity/syslog-logs"]) == 7
+results["s00-raw"]["crowdsecurity/syslog-logs"][0].Success == false
+results["s00-raw"]["crowdsecurity/syslog-logs"][1].Success == false
+results["s00-raw"]["crowdsecurity/syslog-logs"][2].Success == false
+results["s00-raw"]["crowdsecurity/syslog-logs"][3].Success == false
+results["s00-raw"]["crowdsecurity/syslog-logs"][4].Success == false
+results["s00-raw"]["crowdsecurity/syslog-logs"][5].Success == false
+results["s00-raw"]["crowdsecurity/syslog-logs"][6].Success == false
+len(results["s01-parse"]["crowdsecurity/nextcloud-logs"]) == 7
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][0].Success == true
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][0].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest00\",\"level\":2,\"time\":\"2026-12-28T10:00:00+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: alice (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][0].Evt.Parsed["program"] == "Nextcloud"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][0].Evt.Parsed["source_ip"] == "203.0.113.9"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][0].Evt.Parsed["target_user"] == "alice"
+basename(results["s01-parse"]["crowdsecurity/nextcloud-logs"][0].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][0].Evt.Meta["datasource_type"] == "file"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][0].Evt.Meta["log_type"] == "nextcloud_failed_auth"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][0].Evt.Meta["service"] == "nextcloud"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][0].Evt.Meta["source_ip"] == "203.0.113.9"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][0].Evt.Meta["target_user"] == "alice"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][0].Evt.Whitelisted == false
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][1].Success == true
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][1].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest01\",\"level\":2,\"time\":\"2026-12-28T10:00:01+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: bob smith (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][1].Evt.Parsed["program"] == "Nextcloud"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][1].Evt.Parsed["source_ip"] == "203.0.113.9"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][1].Evt.Parsed["target_user"] == "bob smith"
+basename(results["s01-parse"]["crowdsecurity/nextcloud-logs"][1].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][1].Evt.Meta["datasource_type"] == "file"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][1].Evt.Meta["log_type"] == "nextcloud_failed_auth"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][1].Evt.Meta["service"] == "nextcloud"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][1].Evt.Meta["source_ip"] == "203.0.113.9"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][1].Evt.Meta["target_user"] == "bob smith"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][1].Evt.Whitelisted == false
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][2].Success == true
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][2].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest02\",\"level\":2,\"time\":\"2026-12-28T10:00:02+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: x (Remote IP: 198.51.100.7) (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][2].Evt.Parsed["program"] == "Nextcloud"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][2].Evt.Parsed["source_ip"] == "203.0.113.9"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][2].Evt.Parsed["target_user"] == "x (Remote IP: 198.51.100.7)"
+basename(results["s01-parse"]["crowdsecurity/nextcloud-logs"][2].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][2].Evt.Meta["datasource_type"] == "file"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][2].Evt.Meta["log_type"] == "nextcloud_failed_auth"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][2].Evt.Meta["service"] == "nextcloud"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][2].Evt.Meta["source_ip"] == "203.0.113.9"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][2].Evt.Meta["target_user"] == "x (Remote IP: 198.51.100.7)"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][2].Evt.Whitelisted == false
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][3].Success == true
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][3].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest03\",\"level\":2,\"time\":\"2026-12-28T10:00:03+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: y (Remote IP: 2001:db8::7) (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][3].Evt.Parsed["program"] == "Nextcloud"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][3].Evt.Parsed["source_ip"] == "203.0.113.9"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][3].Evt.Parsed["target_user"] == "y (Remote IP: 2001:db8::7)"
+basename(results["s01-parse"]["crowdsecurity/nextcloud-logs"][3].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][3].Evt.Meta["datasource_type"] == "file"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][3].Evt.Meta["log_type"] == "nextcloud_failed_auth"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][3].Evt.Meta["service"] == "nextcloud"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][3].Evt.Meta["source_ip"] == "203.0.113.9"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][3].Evt.Meta["target_user"] == "y (Remote IP: 2001:db8::7)"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][3].Evt.Whitelisted == false
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][4].Success == true
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][4].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest04\",\"level\":2,\"time\":\"2026-12-28T10:00:04+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: Bruteforce attempt from \\\"198.51.100.8\\\" detected for action \\\"login\\\" (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][4].Evt.Parsed["program"] == "Nextcloud"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][4].Evt.Parsed["source_ip"] == "203.0.113.9"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][4].Evt.Parsed["target_user"] == "Bruteforce attempt from \\\"198.51.100.8\\\" detected for action \\\"login\\\""
+basename(results["s01-parse"]["crowdsecurity/nextcloud-logs"][4].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][4].Evt.Meta["datasource_type"] == "file"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][4].Evt.Meta["log_type"] == "nextcloud_failed_auth"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][4].Evt.Meta["service"] == "nextcloud"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][4].Evt.Meta["source_ip"] == "203.0.113.9"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][4].Evt.Meta["target_user"] == "Bruteforce attempt from \\\"198.51.100.8\\\" detected for action \\\"login\\\""
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][4].Evt.Whitelisted == false
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][5].Success == true
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][5].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest05\",\"level\":2,\"time\":\"2026-12-28T10:00:05+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: Trusted domain error. \\\"198.51.100.9\\\" x (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][5].Evt.Parsed["program"] == "Nextcloud"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][5].Evt.Parsed["source_ip"] == "203.0.113.9"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][5].Evt.Parsed["target_user"] == "Trusted domain error. \\\"198.51.100.9\\\" x"
+basename(results["s01-parse"]["crowdsecurity/nextcloud-logs"][5].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][5].Evt.Meta["datasource_type"] == "file"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][5].Evt.Meta["log_type"] == "nextcloud_failed_auth"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][5].Evt.Meta["service"] == "nextcloud"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][5].Evt.Meta["source_ip"] == "203.0.113.9"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][5].Evt.Meta["target_user"] == "Trusted domain error. \\\"198.51.100.9\\\" x"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][5].Evt.Whitelisted == false
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][6].Success == true
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][6].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest06\",\"level\":2,\"time\":\"2026-12-28T10:00:06+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: 'x' (Remote IP: '198.51.100.10' (Remote IP: '203.0.113.9')\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][6].Evt.Parsed["program"] == "Nextcloud"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][6].Evt.Parsed["source_ip"] == "203.0.113.9"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][6].Evt.Parsed["target_user"] == "x' (Remote IP: '198.51.100.10"
+basename(results["s01-parse"]["crowdsecurity/nextcloud-logs"][6].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][6].Evt.Meta["datasource_type"] == "file"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][6].Evt.Meta["log_type"] == "nextcloud_failed_auth"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][6].Evt.Meta["service"] == "nextcloud"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][6].Evt.Meta["source_ip"] == "203.0.113.9"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][6].Evt.Meta["target_user"] == "x' (Remote IP: '198.51.100.10"
+results["s01-parse"]["crowdsecurity/nextcloud-logs"][6].Evt.Whitelisted == false
+len(results["s02-enrich"]["crowdsecurity/dateparse-enrich"]) == 7
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][0].Success == true
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][0].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest00\",\"level\":2,\"time\":\"2026-12-28T10:00:00+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: alice (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][0].Evt.Parsed["program"] == "Nextcloud"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][0].Evt.Parsed["source_ip"] == "203.0.113.9"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][0].Evt.Parsed["target_user"] == "alice"
+basename(results["s02-enrich"]["crowdsecurity/dateparse-enrich"][0].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][0].Evt.Meta["datasource_type"] == "file"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][0].Evt.Meta["log_type"] == "nextcloud_failed_auth"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][0].Evt.Meta["service"] == "nextcloud"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][0].Evt.Meta["source_ip"] == "203.0.113.9"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][0].Evt.Meta["target_user"] == "alice"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][0].Evt.Meta["timestamp"] == "2026-12-28T10:00:00Z"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][0].Evt.Enriched["MarshaledTime"] == "2026-12-28T10:00:00Z"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][0].Evt.Whitelisted == false
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][1].Success == true
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][1].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest01\",\"level\":2,\"time\":\"2026-12-28T10:00:01+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: bob smith (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][1].Evt.Parsed["program"] == "Nextcloud"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][1].Evt.Parsed["source_ip"] == "203.0.113.9"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][1].Evt.Parsed["target_user"] == "bob smith"
+basename(results["s02-enrich"]["crowdsecurity/dateparse-enrich"][1].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][1].Evt.Meta["datasource_type"] == "file"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][1].Evt.Meta["log_type"] == "nextcloud_failed_auth"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][1].Evt.Meta["service"] == "nextcloud"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][1].Evt.Meta["source_ip"] == "203.0.113.9"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][1].Evt.Meta["target_user"] == "bob smith"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][1].Evt.Meta["timestamp"] == "2026-12-28T10:00:01Z"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][1].Evt.Enriched["MarshaledTime"] == "2026-12-28T10:00:01Z"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][1].Evt.Whitelisted == false
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][2].Success == true
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][2].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest02\",\"level\":2,\"time\":\"2026-12-28T10:00:02+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: x (Remote IP: 198.51.100.7) (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][2].Evt.Parsed["program"] == "Nextcloud"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][2].Evt.Parsed["source_ip"] == "203.0.113.9"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][2].Evt.Parsed["target_user"] == "x (Remote IP: 198.51.100.7)"
+basename(results["s02-enrich"]["crowdsecurity/dateparse-enrich"][2].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][2].Evt.Meta["datasource_type"] == "file"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][2].Evt.Meta["log_type"] == "nextcloud_failed_auth"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][2].Evt.Meta["service"] == "nextcloud"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][2].Evt.Meta["source_ip"] == "203.0.113.9"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][2].Evt.Meta["target_user"] == "x (Remote IP: 198.51.100.7)"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][2].Evt.Meta["timestamp"] == "2026-12-28T10:00:02Z"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][2].Evt.Enriched["MarshaledTime"] == "2026-12-28T10:00:02Z"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][2].Evt.Whitelisted == false
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][3].Success == true
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][3].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest03\",\"level\":2,\"time\":\"2026-12-28T10:00:03+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: y (Remote IP: 2001:db8::7) (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][3].Evt.Parsed["program"] == "Nextcloud"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][3].Evt.Parsed["source_ip"] == "203.0.113.9"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][3].Evt.Parsed["target_user"] == "y (Remote IP: 2001:db8::7)"
+basename(results["s02-enrich"]["crowdsecurity/dateparse-enrich"][3].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][3].Evt.Meta["datasource_type"] == "file"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][3].Evt.Meta["log_type"] == "nextcloud_failed_auth"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][3].Evt.Meta["service"] == "nextcloud"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][3].Evt.Meta["source_ip"] == "203.0.113.9"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][3].Evt.Meta["target_user"] == "y (Remote IP: 2001:db8::7)"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][3].Evt.Meta["timestamp"] == "2026-12-28T10:00:03Z"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][3].Evt.Enriched["MarshaledTime"] == "2026-12-28T10:00:03Z"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][3].Evt.Whitelisted == false
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][4].Success == true
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][4].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest04\",\"level\":2,\"time\":\"2026-12-28T10:00:04+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: Bruteforce attempt from \\\"198.51.100.8\\\" detected for action \\\"login\\\" (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][4].Evt.Parsed["program"] == "Nextcloud"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][4].Evt.Parsed["source_ip"] == "203.0.113.9"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][4].Evt.Parsed["target_user"] == "Bruteforce attempt from \\\"198.51.100.8\\\" detected for action \\\"login\\\""
+basename(results["s02-enrich"]["crowdsecurity/dateparse-enrich"][4].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][4].Evt.Meta["datasource_type"] == "file"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][4].Evt.Meta["log_type"] == "nextcloud_failed_auth"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][4].Evt.Meta["service"] == "nextcloud"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][4].Evt.Meta["source_ip"] == "203.0.113.9"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][4].Evt.Meta["target_user"] == "Bruteforce attempt from \\\"198.51.100.8\\\" detected for action \\\"login\\\""
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][4].Evt.Meta["timestamp"] == "2026-12-28T10:00:04Z"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][4].Evt.Enriched["MarshaledTime"] == "2026-12-28T10:00:04Z"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][4].Evt.Whitelisted == false
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][5].Success == true
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][5].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest05\",\"level\":2,\"time\":\"2026-12-28T10:00:05+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: Trusted domain error. \\\"198.51.100.9\\\" x (Remote IP: 203.0.113.9)\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][5].Evt.Parsed["program"] == "Nextcloud"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][5].Evt.Parsed["source_ip"] == "203.0.113.9"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][5].Evt.Parsed["target_user"] == "Trusted domain error. \\\"198.51.100.9\\\" x"
+basename(results["s02-enrich"]["crowdsecurity/dateparse-enrich"][5].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][5].Evt.Meta["datasource_type"] == "file"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][5].Evt.Meta["log_type"] == "nextcloud_failed_auth"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][5].Evt.Meta["service"] == "nextcloud"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][5].Evt.Meta["source_ip"] == "203.0.113.9"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][5].Evt.Meta["target_user"] == "Trusted domain error. \\\"198.51.100.9\\\" x"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][5].Evt.Meta["timestamp"] == "2026-12-28T10:00:05Z"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][5].Evt.Enriched["MarshaledTime"] == "2026-12-28T10:00:05Z"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][5].Evt.Whitelisted == false
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][6].Success == true
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][6].Evt.Parsed["message"] == "{\"reqId\":\"InjectionTest06\",\"level\":2,\"time\":\"2026-12-28T10:00:06+00:00\",\"remoteAddr\":\"203.0.113.9\",\"user\":\"--\",\"app\":\"no app in context\",\"method\":\"POST\",\"url\":\"/login\",\"message\":\"Login failed: 'x' (Remote IP: '198.51.100.10' (Remote IP: '203.0.113.9')\",\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64; rv:95.0) Gecko/20100101 Firefox/95.0\",\"version\":\"35.0.4.1\"}"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][6].Evt.Parsed["program"] == "Nextcloud"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][6].Evt.Parsed["source_ip"] == "203.0.113.9"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][6].Evt.Parsed["target_user"] == "x' (Remote IP: '198.51.100.10"
+basename(results["s02-enrich"]["crowdsecurity/dateparse-enrich"][6].Evt.Meta["datasource_path"]) == "nextcloud-logs-injection.log"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][6].Evt.Meta["datasource_type"] == "file"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][6].Evt.Meta["log_type"] == "nextcloud_failed_auth"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][6].Evt.Meta["service"] == "nextcloud"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][6].Evt.Meta["source_ip"] == "203.0.113.9"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][6].Evt.Meta["target_user"] == "x' (Remote IP: '198.51.100.10"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][6].Evt.Meta["timestamp"] == "2026-12-28T10:00:06Z"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][6].Evt.Enriched["MarshaledTime"] == "2026-12-28T10:00:06Z"
+results["s02-enrich"]["crowdsecurity/dateparse-enrich"][6].Evt.Whitelisted == false
+len(results["success"][""]) == 0
